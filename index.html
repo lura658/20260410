@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vue.js 練習範例目錄</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f2f5;
+      display: flex;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .sidebar {
+      flex: 0 0 320px;
+      background-color: #ffffff;
+      padding: 30px 20px;
+      box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+      overflow-y: auto;
+    }
+    .main-content {
+      flex: 1;
+      background-color: #f9f9f9;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    h1 {
+      color: #42b883; /* Vue 官方主題色 */
+      margin-bottom: 5px;
+      font-size: 22px;
+    }
+    .student-id {
+      color: #7f8c8d;
+      font-size: 13px;
+      margin-top: 0;
+      margin-bottom: 25px;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 12px;
+    }
+    a {
+      text-decoration: none;
+      color: #35495e;
+      font-size: 15px;
+      display: block;
+      padding: 12px 15px;
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    a:hover {
+      background-color: #42b883;
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h1>📗 Vue.js 練習範例目錄</h1>
+    <div class="student-id">學號：413730101</div>
+    
+    <ul>
+      <li><a href="ex1/index.html" target="content-frame">Example 1 (ex1)：第一個 Vue 頁面 (基本計數)</a></li>
+      <li><a href="ex2/index.html" target="content-frame">Example 2 (ex2)：基本資料綁定 (自我介紹)</a></li>
+      <li><a href="ex3/index.html" target="content-frame">Example 3 (ex3)：Methods 方法 (計數與重設)</a></li>
+      <li><a href="ex4/index.html" target="content-frame">Example 4 (ex4)：v-model 雙向綁定</a></li>
+      <li><a href="ex5/index.html" target="content-frame">Example 5 (ex5)：v-if 條件渲染</a></li>
+      <li><a href="ex6/index.html" target="content-frame">Example 6 (ex6)：練習六</a></li>
+      <li><a href="ex7/index.html" target="content-frame">Example 7 (ex7)：Computed 計算屬性 (折扣與稅金)</a></li>
+      <li><a href="ex8/index.html" target="content-frame">Example 8 (ex8)：動態 Style 與 Class 綁定</a></li>
+      <li><a href="ex9/index.html" target="content-frame">Example 9 (ex9)：綜合練習 - 待辦事項清單</a></li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <!-- 預設載入第一個練習 -->
+    <iframe name="content-frame" src="ex1/index.html" title="內容顯示區"></iframe>
+  </div>
+</body>
+</html>
